@@ -128,9 +128,31 @@ openclaw plugins install @martian-engineering/lossless-claw
 
 Operator-kit handles the *identity and workspace structure*. Lossless-claw handles the *conversation memory* — DAG-based summarization with incremental compaction so your operator remembers what happened across sessions.
 
+## Ready-Made Agent Templates
+
+Got operator-kit running? Add a pre-built agent in minutes:
+
+| Template | What It Does | Price |
+|----------|-------------|-------|
+| [Homelab Monitor](https://agents.imogenlabs.ai/templates/homelab-monitor) | Docker health checks, crash loop detection, auto-restart | $29 |
+| [Morning Briefing](https://agents.imogenlabs.ai/templates/morning-briefing) | Calendar, email, weather, news, tasks — one morning message | $19 |
+| [Content Pipeline](https://agents.imogenlabs.ai/templates/content-pipeline) | Blog drafts, social posts, built-in humanizer, approval gates | $29 |
+| [Security Audit](https://agents.imogenlabs.ai/templates/security-audit) | Nightly scans: ports, Docker, SSH, SSL, file permissions | $39 |
+| [Project Manager](https://agents.imogenlabs.ai/templates/project-manager) | Standups, sprint tracking, velocity reports | $39 |
+| [Crypto Market](https://agents.imogenlabs.ai/templates/crypto-market) | CoinGecko + Binance + Etherscan. Price alerts, whale watching | $39 |
+| [Stock & Finance](https://agents.imogenlabs.ai/templates/stock-finance) | Alpha Vantage + FRED. Market briefings, economic indicators | $39 |
+| [News & Sentiment](https://agents.imogenlabs.ai/templates/news-sentiment) | NewsAPI + Reddit + HN. Keyword monitoring, sentiment scoring | $29 |
+| [API Discovery](https://agents.imogenlabs.ai/templates/api-discovery) | Search 1,400+ free APIs from the public-apis repo | $49 |
+
+All templates use free public APIs. [Bundle all 9 for $149](https://agents.imogenlabs.ai/#templates) (save $162).
+
+Want the full guide? [The Imogen Playbook](https://agents.imogenlabs.ai/#templates) ($149) — 11 chapters on building an AI operator from scratch.
+
+Don't want to self-host? [Managed hosting](https://agents.imogenlabs.ai/#pricing) starts at $29/mo.
+
 ## Inspired By
 
-Built from the patterns behind [Imogen](https://imogenlabs.ai), the AI operator at ImogenLabs.
+Built from the patterns behind Imogen, the AI operator at [Imogen Labs](https://agents.imogenlabs.ai).
 
 ## Links
 
