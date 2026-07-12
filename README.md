@@ -34,14 +34,14 @@ openclaw plugins install @imogenlabs/operator-kit
 │   └── global/
 │       └── ask-before-external.yaml   # Seed instinct (confidence: 0.9)
 │
-├── agents/                    # (optional) Multi-agent roles
-│   ├── orchestrator/SOUL.md   # Strategy, dispatch, full capabilities
-│   ├── coder/SOUL.md          # Code changes, builds, tests
-│   ├── security/SOUL.md       # Monitoring, anomaly detection
-│   └── researcher/SOUL.md     # External research, fact-checking
-│
-└── cron/                      # (optional) Starter automation
-    └── jobs.json              # Morning briefing + nightly rundown
+└── agents/                    # (optional) Multi-agent roles
+    ├── orchestrator/SOUL.md   # Strategy, dispatch, full capabilities
+    ├── coder/SOUL.md          # Code changes, builds, tests
+    ├── security/SOUL.md       # Monitoring, anomaly detection
+    └── researcher/SOUL.md     # External research, fact-checking
+
+~/.openclaw/cron/              # (optional) Starter automation — sibling of workspace/
+└── jobs.json                  # Morning briefing + nightly rundown
 ```
 
 ## What You Get
