@@ -9,8 +9,11 @@ in any file here.
 
 `package.json` has no build, test or lint script, and there are no workflows. A change is
 checked by reading it against the README's scaffold tree and, where the OpenClaw tooling is
-installed, by installing the plugin and looking at the files it writes. Where it is not
-installed, say "could not check", not "works".
+installed, by installing the plugin and looking at the files it writes. To check a change
+in this checkout, install it by path (`openclaw plugins install --link .`); installing
+`@imogenlabs/operator-kit` by name tests only the published package. Use an empty
+workspace: the scaffold skips files that already exist, so an old file can hide a changed
+template. Where the tooling is not installed, say "could not check", not "works".
 
 ## Rules
 
